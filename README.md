@@ -24,6 +24,18 @@ PXL VJ native source is GPL-2.0-or-later. Full licenses and third-party notices
 are included in the matching source archive and Mac app. No pairing secret or
 development signing profile is distributed.
 
+## Development preview
+
+The Mac feature tour covers development through 0.6.2. The screen captures
+show the Rave Patch Bank, PATCH, animated masks and tracking from the native
+development builds. The iPad Control 0.4.0 gallery shows the actual SwiftUI
+views running on an iPad Pro simulator with an offline demo set and factory
+preset thumbnails. It does not show a live connection to the Mac.
+
+The preview is separate from the public 0.3.0 release. Each new screen in
+`assets/screenshots` has a small WebP for the page and a full-size WebP
+for the viewer. Keep these paths relative to the project root.
+
 ## Website maintenance
 
 Static HTML/CSS/JS at the repository root. GitHub Pages publishes main from /.
