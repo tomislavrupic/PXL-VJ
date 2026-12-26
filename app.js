@@ -69,7 +69,8 @@ dialog.addEventListener('click', event => {
   if (event.clientY < r.top || event.clientY > r.bottom || event.clientX < r.left || event.clientX > r.right) dialog.close();
 });
 
-fetch('downloads/release.json').then(r=>{if(!r.ok)throw Error('Release metadata unavailable');return r.json()}).then(release=>{
+fetch('downloads/release.json?v=062').then(r=>{if(!r.ok)throw Error('Release metadata unavailable');return r.json()}).then(release=>{
+ if(release.version !== '0.6.2' || release.build !== 18) return;
  if(release.notarized===true&&release.gatekeeper==='accepted')document.querySelector('#notary-label').textContent='APPLE NOTARIZED';
  document.querySelector('#release-size').textContent=`${(release.bytes/1048576).toFixed(1)} MB · Developer ID signed`;
 }).catch(()=>{});

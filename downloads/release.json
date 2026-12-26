@@ -1,14 +1,43 @@
 {
-  "version": "0.3.0",
-  "build": 6,
+  "version": "0.6.2",
+  "build": 18,
   "platform": "macOS",
   "architecture": "arm64",
   "minimumOS": "14.0",
   "notarized": true,
   "gatekeeper": "accepted",
   "ticketStapled": true,
-  "bytes": 4312752,
-  "sha256": "ec21968e7028f6e11301870c86453d9c84b08331ac1e22caa049d73044bf3d9a",
-  "sourceSHA256": "09f28b87c5788e699f1d56059a0bb941840a2a6ce68dee590a2c6fa5da1ad8cb",
-  "notarySubmission": "a85690d0-a84e-4c7f-9049-3b04e4b3b184"
+  "file": "PXL-VJ-0.6.2-mac-arm64.zip",
+  "url": "https://github.com/tomislavrupic/PXL-VJ/releases/download/v0.6.2/PXL-VJ-0.6.2-mac-arm64.zip",
+  "bytes": 11227875,
+  "sha256": "b79a0aabc76c83d4e0acbc2af9374eaaeb2811949c1f4d42bc5817f3df88747f",
+  "notarySubmission": "6ba158e0-e553-4670-a5aa-764e6cf72755",
+  "sourceSHA256": "627214095730aebdcf33315618a896621b40ff5ea531f9ec1e4b2fea64ecf549",
+  "source": {
+    "file": "PXL-VJ-0.6.2-source.tar.gz",
+    "url": "https://github.com/tomislavrupic/PXL-VJ/releases/download/v0.6.2/PXL-VJ-0.6.2-source.tar.gz",
+    "bytes": 13823325,
+    "sha256": "627214095730aebdcf33315618a896621b40ff5ea531f9ec1e4b2fea64ecf549"
+  },
+  "ipad": {
+    "version": "0.4.0",
+    "build": 4,
+    "platform": "iPadOS",
+    "minimumOS": "17.0",
+    "architecture": "arm64",
+    "signed": false,
+    "requiresSigning": true,
+    "ipa": {
+      "file": "PXL-VJ-Control-0.4.0-unsigned.ipa",
+      "url": "https://github.com/tomislavrupic/PXL-VJ/releases/download/v0.6.2/PXL-VJ-Control-0.4.0-unsigned.ipa",
+      "bytes": 688373,
+      "sha256": "1667ccecae656fc2f85996669310cc4803662cc0eeda821e0d3feb2a90f359e9"
+    },
+    "project": {
+      "file": "PXL-VJ-Control-0.4.0-Xcode.zip",
+      "url": "https://github.com/tomislavrupic/PXL-VJ/releases/download/v0.6.2/PXL-VJ-Control-0.4.0-Xcode.zip",
+      "bytes": 91452,
+      "sha256": "43596168717218184f243db2b4cb24443b201d20647257bef738e39473d17cb6"
+    }
+  }
 }
